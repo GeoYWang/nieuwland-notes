@@ -1,0 +1,4 @@
+d=6 start=0 lambda=1.0000000000000
+d=6 start=1 lambda=1.0000934735765
+d=6 start=11 lambda=1.0000934735765
+BEST 6 np.float64(1.0000934735765161)

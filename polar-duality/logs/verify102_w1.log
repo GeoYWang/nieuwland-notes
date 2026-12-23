@@ -1,0 +1,5 @@
+c* = 51/50, r = 1697/4096, leaves 60140, pruned 4296
+  worker 1: 1/60140
+  worker 1: 40001/60140
+worker 1/2: leaves checked, failures = 0
+RESULT PASS

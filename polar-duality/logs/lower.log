@@ -1,0 +1,11 @@
+polar(CO) * 2 vertices: [(-2, 0, 0), (-1, -1, -1), (-1, -1, 1), (-1, 1, -1), (-1, 1, 1), (0, -2, 0), (0, 0, -2), (0, 0, 2), (0, 2, 0), (1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1), (2, 0, 0)]
+CO and RD are polar duals: polar(CO) = RD/2, polar(RD) = CO/2  [checked]
+CO vertex set identical to Hervay data.json: True
+CO: Hervay pose t=[0.0, 0.0], numeric max scale with t=0: 1.014611872355  (claimed nu 1.0146118723545763)
+CO: re-optimised numeric max scale: 1.014611872355
+CO: EXACT: rational pose, outer shadow 6-gon, exact sup scale = 1.014611871488; strict containment verified at c = 101461187/100000000 with min Euclidean margin 1.796e-09
+RD vertex set identical to Hervay data.json: True
+RD: Hervay pose t=[0.0, 0.0], numeric max scale with t=0: 1.027227945437  (claimed nu 1.0272279454371651)
+RD: re-optimised numeric max scale: 1.027227945437
+RD: EXACT: rational pose, outer shadow 8-gon, exact sup scale = 1.027227944605; strict containment verified at c = 51361397/50000000 with min Euclidean margin 6.806e-09
+wrote certs/lower_bounds.json

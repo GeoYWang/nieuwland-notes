@@ -1,0 +1,34 @@
+c* = 1014/1000 = 1.014
+iter 1: processed 6656, leaves 4614, pruned 327, open 3885, fails 0, min open hw 1.25e-01, t=0s
+iter 2: processed 10541, leaves 6104, pruned 502, open 4615, fails 0, min open hw 6.25e-02, t=0s
+iter 3: processed 15156, leaves 7736, pruned 741, open 5727, fails 0, min open hw 6.25e-02, t=1s
+iter 4: processed 20883, leaves 9738, pruned 1001, open 7190, fails 0, min open hw 5.18e-02, t=1s
+iter 5: processed 28073, leaves 12291, pruned 1339, open 8936, fails 0, min open hw 5.18e-02, t=1s
+iter 6: processed 37009, leaves 15536, pruned 1756, open 10965, fails 0, min open hw 5.18e-02, t=1s
+iter 7: processed 47974, leaves 19726, pruned 2228, open 13078, fails 0, min open hw 3.12e-02, t=2s
+iter 8: processed 61052, leaves 24823, pruned 2765, open 15425, fails 0, min open hw 3.12e-02, t=2s
+iter 9: processed 76477, leaves 30707, pruned 3389, open 18458, fails 0, min open hw 2.59e-02, t=3s
+iter 10: processed 94935, leaves 37752, pruned 4145, open 22070, fails 0, min open hw 2.59e-02, t=4s
+iter 11: processed 117005, leaves 46582, pruned 5092, open 25533, fails 0, min open hw 2.59e-02, t=5s
+iter 12: processed 142538, leaves 56869, pruned 6153, open 29431, fails 0, min open hw 1.56e-02, t=6s
+iter 13: processed 171969, leaves 69142, pruned 7306, open 33163, fails 0, min open hw 1.56e-02, t=7s
+iter 14: processed 205132, leaves 83870, pruned 8474, open 35702, fails 0, min open hw 1.29e-02, t=8s
+iter 15: processed 240834, leaves 100069, pruned 9733, open 37747, fails 0, min open hw 1.29e-02, t=10s
+iter 16: processed 278581, leaves 117967, pruned 10958, open 38473, fails 0, min open hw 1.29e-02, t=12s
+iter 17: processed 317054, leaves 135848, pruned 12301, open 39841, fails 0, min open hw 7.81e-03, t=13s
+iter 18: processed 356895, leaves 152486, pruned 13730, open 44977, fails 0, min open hw 7.81e-03, t=15s
+iter 19: processed 401872, leaves 170826, pruned 14950, open 52048, fails 3, min open hw 6.47e-03, t=17s
+iter 20: processed 453920, leaves 190846, pruned 16531, open 62467, fails 7, min open hw 6.47e-03, t=19s
+iter 21: processed 516387, leaves 214039, pruned 18805, open 76274, fails 7, min open hw 6.47e-03, t=22s
+iter 22: processed 592661, leaves 242999, pruned 21884, open 91549, fails 7, min open hw 6.47e-03, t=25s
+iter 23: processed 684210, leaves 275662, pruned 25451, open 114181, fails 19, min open hw 3.91e-03, t=29s
+iter 24: processed 798391, leaves 316449, pruned 28930, open 143283, fails 32, min open hw 3.91e-03, t=33s
+iter 25: processed 941674, leaves 364270, pruned 33472, open 186302, fails 72, min open hw 3.91e-03, t=39s
+iter 26: processed 1127976, leaves 425575, pruned 40267, open 243137, fails 103, min open hw 3.24e-03, t=46s
+iter 27: processed 1371113, leaves 504443, pruned 49246, open 319385, fails 190, min open hw 3.24e-03, t=56s
+iter 28: processed 1690498, leaves 607136, pruned 61830, open 420334, fails 423, min open hw 1.95e-03, t=68s
+iter 29: processed 2110832, leaves 741413, pruned 73716, open 559576, fails 749, min open hw 1.95e-03, t=85s
+iter 30: processed 2670408, leaves 907007, pruned 91316, open 769276, fails 1293, min open hw 1.95e-03, t=107s
+iter 31: processed 3439684, leaves 1120347, pruned 114065, open 1087523, fails 2093, min open hw 1.62e-03, t=138s
+maxboxes reached
+done: leaves 1120347, pruned 114065, fails 2093, open 1087523

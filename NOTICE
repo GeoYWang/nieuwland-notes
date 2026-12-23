@@ -1,0 +1,7 @@
+nieuwland-notes
+Copyright 2026 GeoYWang
+
+This product includes software developed by Bence Hervay
+(https://github.com/bence-hervay/nopert-nieuwland-lean, Apache-2.0):
+the files under hypercube-upper-bound/lean/HigherDimensions/ are unchanged copies of his
+definition files at commit d7068ef.

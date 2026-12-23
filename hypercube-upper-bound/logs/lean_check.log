@@ -1,0 +1,21 @@
+Hypercube.UpperBound.nieuwland_le_sqrt : ∀ (d : ℕ), 2 ≤ d → (Hypercube.polytope d).nieuwland ≤ √(↑d / (↑d - 1))
+@Hypercube.UpperBound.sq_mul_le_of_fitsThrough_smul : ∀ {n : ℕ},
+  1 ≤ n →
+    ∀ {c : ℝ},
+      0 ≤ c →
+        (Polytope.smul c (Hypercube.polytope (n + 1))).FitsThrough (Hypercube.polytope (n + 1)) → c ^ 2 * ↑n ≤ ↑n + 1
+'Nieuwland.HigherDimensions.Hypercube.UpperBound.nieuwland_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def Nieuwland.HigherDimensions.Polytope.nieuwland : {d : ℕ} → Polytope d → ℝ :=
+fun {d} P => sSup {c | 0 < c ∧ (Polytope.smul c P).FitsThrough P}
+def Nieuwland.HigherDimensions.Polytope.FitsThrough : {d : ℕ} → Polytope d → Polytope d → Prop :=
+fun {d} plug hole =>
+  ∃ R₁ ∈ SO(d),
+    ∃ R₂ ∈ SO(d),
+      ∃ t,
+        {x | ∃ x_1 ∈ plug.hull, proj (R₁.mulVec x_1) + t = x} ⊆
+          interior {x | ∃ x_1 ∈ hole.hull, proj (R₂.mulVec x_1) = x}
+def Nieuwland.HigherDimensions.Hypercube.polytope : (d : ℕ) → Polytope d :=
+fun d => { vertices := Fintype.piFinset fun x => {-1, 1} }
+Build completed successfully (2256 jobs).

@@ -1,0 +1,26 @@
+c* = 102/100 = 1.02
+iter 1: processed 6656, leaves 4775, pruned 311, open 3579, fails 0, min open hw 1.25e-01, t=0s
+iter 2: processed 10235, leaves 6217, pruned 473, open 4112, fails 0, min open hw 6.25e-02, t=1s
+iter 3: processed 14347, leaves 7708, pruned 681, open 5034, fails 0, min open hw 6.25e-02, t=1s
+iter 4: processed 19381, leaves 9724, pruned 905, open 5812, fails 0, min open hw 5.18e-02, t=1s
+iter 5: processed 25193, leaves 12015, pruned 1166, open 6781, fails 0, min open hw 5.18e-02, t=1s
+iter 6: processed 31974, leaves 14777, pruned 1445, open 7759, fails 0, min open hw 5.18e-02, t=1s
+iter 7: processed 39733, leaves 18063, pruned 1777, open 8614, fails 0, min open hw 3.12e-02, t=2s
+iter 8: processed 48347, leaves 21791, pruned 2123, open 9426, fails 0, min open hw 3.12e-02, t=2s
+iter 9: processed 57773, leaves 25966, pruned 2479, open 10146, fails 0, min open hw 2.59e-02, t=3s
+iter 10: processed 67919, leaves 30656, pruned 2847, open 10544, fails 0, min open hw 2.59e-02, t=3s
+iter 11: processed 78463, leaves 35918, pruned 3251, open 10160, fails 0, min open hw 2.59e-02, t=4s
+iter 12: processed 88623, leaves 41448, pruned 3592, open 8919, fails 0, min open hw 1.56e-02, t=4s
+iter 13: processed 97542, leaves 46639, pruned 3846, open 7202, fails 0, min open hw 1.56e-02, t=5s
+iter 14: processed 104744, leaves 51182, pruned 4017, open 5147, fails 0, min open hw 1.56e-02, t=5s
+iter 15: processed 109891, leaves 54480, pruned 4127, open 3588, fails 0, min open hw 1.29e-02, t=5s
+iter 16: processed 113479, leaves 56955, pruned 4209, open 2144, fails 0, min open hw 1.29e-02, t=5s
+iter 17: processed 115623, leaves 58457, pruned 4264, open 1229, fails 0, min open hw 7.81e-03, t=5s
+iter 18: processed 116852, leaves 59381, pruned 4287, open 587, fails 0, min open hw 7.81e-03, t=5s
+iter 19: processed 117439, leaves 59848, pruned 4291, open 236, fails 0, min open hw 7.81e-03, t=6s
+iter 20: processed 117675, leaves 60036, pruned 4294, open 93, fails 0, min open hw 7.81e-03, t=6s
+iter 21: processed 117768, leaves 60119, pruned 4296, open 18, fails 0, min open hw 7.81e-03, t=6s
+iter 22: processed 117786, leaves 60135, pruned 4296, open 4, fails 0, min open hw 7.81e-03, t=6s
+iter 23: processed 117790, leaves 60138, pruned 4296, open 2, fails 0, min open hw 7.81e-03, t=6s
+iter 24: processed 117792, leaves 60140, pruned 4296, open 0, fails 0, min open hw 0.00e+00, t=6s
+done: leaves 60140, pruned 4296, fails 0, open 0

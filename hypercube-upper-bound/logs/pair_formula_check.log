@@ -1,0 +1,10 @@
+random configs, d=3..6, max |pair - vertex| = 3.3306690738754696e-16
+best_d3_seed1.npz d=3 vertex 1.060660171780 pairs 1.060660171780
+best_d4_seed1.npz d=4 vertex 1.007434756884 pairs 1.007434756884
+best_d4_seed2.npz d=4 vertex 1.007434756884 pairs 1.007434756884
+best_d5_seed1.npz d=5 vertex 1.000839446859 pairs 1.000839446859
+best_d5_seed2.npz d=5 vertex 1.000064522914 pairs 1.000064522914
+best_d5_seed3.npz d=5 vertex 1.000839446859 pairs 1.000839446859
+best_lift_d6.npz d=6 vertex 1.000082992340 pairs 1.000082992340
+best_seeded_d5.npz d=5 vertex 1.000839446859 pairs 1.000839446859
+best_seeded_d6.npz d=6 vertex 1.000000000000 pairs 1.000000000000

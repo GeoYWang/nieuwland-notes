@@ -1,0 +1,12 @@
+# Output of code/check_obstructions.py (run 2026-12-20; part (b) was cut off after d=5 by a machine restart)
+(a) sign-test obstruction
+  d=3: exact lambda=1.000000, corner-test ratios in [1.207107, 1.207107], (d-2+sqrt2)/(d-1)=1.207107, sqrt(d/(d-1))=1.224745
+  d=4: exact lambda=1.000000, corner-test ratios in [1.138071, 1.138071], (d-2+sqrt2)/(d-1)=1.138071, sqrt(d/(d-1))=1.154701
+  d=5: exact lambda=1.000000, corner-test ratios in [1.103553, 1.103553], (d-2+sqrt2)/(d-1)=1.103553, sqrt(d/(d-1))=1.118034
+  d=6: exact lambda=1.000000, corner-test ratios in [1.082843, 1.082843], (d-2+sqrt2)/(d-1)=1.082843, sqrt(d/(d-1))=1.095445
+  d=7: exact lambda=1.000000, corner-test ratios in [1.069036, 1.069036], (d-2+sqrt2)/(d-1)=1.069036, sqrt(d/(d-1))=1.080123
+  d=8: exact lambda=1.000000, corner-test ratios in [1.059173, 1.059173], (d-2+sqrt2)/(d-1)=1.059173, sqrt(d/(d-1))=1.069045
+(b) plug facet-on, hole along the diagonal
+  d=3: best lambda found = 1.035276   (classical bounds allow up to 1.224745)
+  d=4: best lambda found = 1.000000   (classical bounds allow up to 1.154701)
+  d=5: best lambda found = 0.894422   (classical bounds allow up to 1.118034)

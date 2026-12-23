@@ -1,0 +1,4 @@
+polarity: polar(CO) = RD/2 and polar(RD) = CO/2 (exact)
+CO: rotations exactly in SO(3); 12 inner shadow points strictly inside the 6-gon outer shadow at c = 101461187/100000000 = 1.01461187  =>  nu(CO) >= 101461187/100000000
+RD: rotations exactly in SO(3); 14 inner shadow points strictly inside the 8-gon outer shadow at c = 51361397/50000000 = 1.02722794  =>  nu(RD) >= 51361397/50000000
+RESULT PASS
