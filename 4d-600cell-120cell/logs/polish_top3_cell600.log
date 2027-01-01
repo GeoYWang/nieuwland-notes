@@ -1,0 +1,6 @@
+pose #0 start 1.022977053069 -> polished 1.000000000000
+   min F over 400 random kicks (size 1e-5..3e-2): 1.000001598528 (polished 1.000000000000)
+pose #1 start 1.022987986379 -> polished 1.000000000000
+   min F over 400 random kicks (size 1e-5..3e-2): 1.000002261291 (polished 1.000000000000)
+pose #2 start 1.048715186195 -> polished 1.048715186194
+   min F over 400 random kicks (size 1e-5..3e-2): 1.048715813772 (polished 1.048715186194)

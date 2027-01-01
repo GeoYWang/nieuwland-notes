@@ -1,0 +1,8 @@
+{"poly": "cell120std", "idx": 0, "stored": 1.0311366162768874, "recomputed": 1.031136616276917, "polished": 1.0311366162768898, "kick_min": 1.0311373189875732, "trivial": false, "secs": 44}
+{"poly": "cell120std", "idx": 1, "stored": 1.0311406019599239, "recomputed": 1.0311406019599527, "polished": 1.000000000000023, "kick_min": 1.000002609328054, "trivial": true, "secs": 74}
+{"poly": "cell120std", "idx": 2, "stored": 1.0311542493036807, "recomputed": 1.0311542493036963, "polished": 1.0000000000000204, "kick_min": 1.0000023080093525, "trivial": true, "secs": 84}
+{"poly": "cell120std", "idx": 3, "stored": 1.0311611020045957, "recomputed": 1.0311611020046014, "polished": 1.0311611020045854, "kick_min": 1.031161791531744, "trivial": false, "secs": 49}
+{"poly": "cell120std", "idx": 4, "stored": 1.031442953595807, "recomputed": 1.0314429535958611, "polished": 1.0314429535958196, "kick_min": 1.0314433280994288, "trivial": false, "secs": 42}
+{"poly": "cell120std", "idx": 5, "stored": 1.0314516425291829, "recomputed": 1.0314516425292293, "polished": 1.0000000000000213, "kick_min": 1.0000024092615418, "trivial": true, "secs": 79}
+{"poly": "cell120std", "idx": 6, "stored": 1.0315591908126507, "recomputed": 1.0315591908126787, "polished": 1.0315591908126454, "kick_min": 1.0315600671669274, "trivial": false, "secs": 42}
+{"poly": "cell120std", "idx": 7, "stored": 1.0364353646465536, "recomputed": 1.036435364646539, "polished": 1.0364353646465116, "kick_min": 1.0364363377812769, "trivial": false, "secs": 41}
