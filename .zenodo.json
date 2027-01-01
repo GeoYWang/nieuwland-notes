@@ -4,7 +4,7 @@
   "description": "Computer-assisted proof that the Nieuwland number is not invariant under polar duality for point-symmetric polytopes (cuboctahedron vs. rhombic dodecahedron, exact rational certificates), a Lean-checked upper bound for the hypercube, and numerical evidence that the 600-cell and the 120-cell are not Rupert.",
   "creators": [
     {
-      "name": "TO FILL: Family name, Given name"
+      "name": "Wang, Yujia"
     }
   ],
   "license": "Apache-2.0",
