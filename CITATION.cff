@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Nieuwland numbers: polar duality, the hypercube, and the 600-cell and 120-cell"
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/GeoYWang/nieuwland-notes"
+authors:
+  - name: "TO FILL: your name as it should appear"
