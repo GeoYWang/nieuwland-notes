@@ -1,0 +1,47 @@
+{
+  "title": "Nieuwland numbers: polar duality, the hypercube, and the 600-cell and 120-cell",
+  "upload_type": "software",
+  "description": "Computer-assisted proof that the Nieuwland number is not invariant under polar duality for point-symmetric polytopes (cuboctahedron vs. rhombic dodecahedron, exact rational certificates), a Lean-checked upper bound for the hypercube, and numerical evidence that the 600-cell and the 120-cell are not Rupert.",
+  "creators": [
+    {
+      "name": "TO FILL: Family name, Given name"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Rupert property",
+    "Nieuwland number",
+    "polar duality",
+    "computer-assisted proof",
+    "Lean 4",
+    "600-cell",
+    "120-cell"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2608.14912",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.43497",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.24564757",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25728249",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/GeoYWang/cube-in-cube",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
