@@ -1,6 +1,6 @@
 # Nieuwland numbers: polar duality and the hypercube
 
-Two small results on the Nieuwland number ν(P), the supremum of the scales c > 0 such that c·P passes
+Results on the Nieuwland number ν(P), the supremum of the scales c > 0 such that c·P passes
 through a hole in P (the Rupert problem). This repository contains the proofs, the code and the logs.
 
 1. **Polar duality.** ν is not invariant under polar duality, even for point-symmetric polytopes:
@@ -10,6 +10,17 @@ through a hole in P (the Rupert problem). This repository contains the proofs, t
 2. **Hypercube.** For the d-cube, ν(d) ≤ √(d/(d−1)) for every d ≥ 2, so ν(d) → 1.
    Proved in Lean 4 (kernel-checked, axioms `propext`, `Classical.choice`, `Quot.sound` only),
    stated with Bence Hervay's own Lean definitions.
+   **Superseded:** Xiang and Yao (arXiv:2612.43497, 27 December 2026) determine ν(d) exactly (see the update below).
+3. **600-cell and 120-cell** (`4d-600cell-120cell/`, added 2027-01). Numerical evidence, not a proof, that neither is
+   Rupert: no passage in about 75,000 local searches; best non-trivial values 1.0487152 and 1.0311366; an exact
+   first-order test at the trivial poses finds descent for the tesseract and none for the 24-cell, 600-cell and 120-cell.
+
+> **Update, January 2027.** Xiang and Yao, *Polytope skeletons and Nieuwland constants* (arXiv:2612.43497, submitted
+> 27 December 2026), prove ν(d) = f(d−1, d), the edge of the largest (d−1)-cube in the unit d-cube, confirming the
+> Huber–Shultz–Wetzel conjecture; ν(d) = 1 + (49.69… + o(1))·9^(−d). The bound in item 2 was made public here on
+> 23 December 2026 and is kept as an elementary, Lean-checked statement; it is far weaker than their exact value.
+> Our numerics for d = 3, …, 6 agree with it, and f(4,5) = ν(5) = 1.00083944685934978860… is computed with a
+> certificate in [cube-in-cube](https://github.com/GeoYWang/cube-in-cube) (certificates: doi:10.5281/zenodo.25728249).
 
 Both results lean on Bence Hervay's work ([nopert-nieuwland-lean](https://github.com/bence-hervay/nopert-nieuwland-lean),
 commit `d7068ef`, 2026-12-16): see "Credit" below.
@@ -76,7 +87,8 @@ Apache-2.0), so the theorem is about exactly his `Polytope.nieuwland`, `FitsThro
 `lean/Check.lean` prints the statement, the definitions and the axioms (`logs/lean_check.log`). No `sorry`,
 `axiom` or `native_decide`.
 
-Before this, the only upper bound we found is Hervay's ν(d) ≤ d; his README says an upper bound for the true ν is open.
+When this was posted (23 December 2026), the only upper bound we had found was Hervay's ν(d) ≤ d. Since then Xiang and Yao
+(arXiv:2612.43497) have determined ν(d) exactly.
 The bound is far from the truth: Hervay proves ν(d) ≥ 1 + 27·9^(−d), and his staircase poses give 1 + (49.69… + o(1))·9^(−d).
 
 **Numerics (lower estimates only, local search).** `code/` also contains an exact finite formula for the best scale of a
@@ -90,8 +102,8 @@ given pose (a minimum over the d(d−1)/2 coordinate pairs, checked against the 
 | 5 | 1.0008394469 | 1 + 27/9⁵ (Hervay) |
 | 6 | 1.0000934736 | 1 + 27/9⁶ (Hervay) |
 
-For d = 3, …, 6 these equal the optimum of Hervay's staircase family, which is numerical support for the
-Huber–Shultz–Wetzel conjecture ν(d) = f(d−1, d). At d = 7 the search no longer converges. None of this is a proof.
+For d = 3, …, 6 these equal the optimum of Hervay's staircase family and agree with ν(d) = f(d−1, d), which Xiang and
+Yao have since proved. At d = 7 the search no longer converges. None of this is a proof.
 `code/check_obstructions.py` computes the two configurations behind §6 of `hypercube-upper-bound/REPORT.md`: why averaging
 arguments of this kind (mean width, intrinsic volumes, volume, circumradius, corner tests) stop at 1 + Θ(1/d)
 (`logs/check_obstructions.log`).
@@ -131,9 +143,13 @@ character `chr(48 + 2·dim + side)` of a path is one bisection over (s, t, x, y,
 - J. Steininger, S. Yurkevich, arXiv:2112.13754 (§4.4) and *The Nieuwland number of the octahedron*, arXiv:2609.10788.
 - G. Huber, K. P. Shultz, J. E. Wetzel, *The n-cube is Rupert*, Amer. Math. Monthly 125 (2018) 505–512.
 - K. R. Pechenick DeVicci Shultz, *Largest m-cube in an n-cube: partial solution*, KITP preprint 13-142.
+- Z. Xiang, R. Yao, *Polytope skeletons and Nieuwland constants*, arXiv:2612.43497 (2026).
+- Largest m-cube in the unit n-cube: exact values for (m,n) = (3,5), (3,7) and (4,6), doi:10.5281/zenodo.25799405;
+  code [github.com/GeoYWang/cube-in-cube](https://github.com/GeoYWang/cube-in-cube).
 
-Literature checked up to 2026-12-22; we found no earlier answer to the duality question and no earlier upper bound
-for the hypercube below ν ≤ d.
+Literature checked up to 2026-12-22 for the first version; we found no earlier answer to the duality question and no
+earlier upper bound for the hypercube below ν ≤ d. Rechecked 2026-12-30: Hervay's repository (commit 6e5b9fb) still
+lists the 600-cell and the 120-cell as open.
 
 ## License
 
